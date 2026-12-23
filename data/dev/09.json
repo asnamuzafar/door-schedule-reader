@@ -1,0 +1,73 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D02",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D03",
+   "location": "Plant Room",
+   "rating": "FD30",
+   "width": "3000",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D04",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D05",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D06",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H1"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 2,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Plant Room"
+  },
+  {
+   "row": 2,
+   "field": "width",
+   "rule": "size",
+   "message": "3000 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

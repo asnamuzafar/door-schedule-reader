@@ -1,0 +1,112 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G02",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G03",
+   "location": "Store",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G04",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G05",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G06",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G07",
+   "location": "WC",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G08",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G09",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "3000",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G10",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G11",
+   "location": "Store",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H3"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 8,
+   "field": "width",
+   "rule": "size",
+   "message": "3000 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

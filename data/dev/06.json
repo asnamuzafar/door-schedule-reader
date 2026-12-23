@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "826",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G03",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G04",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G04",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G06",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 4,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G04 also appears on row 4"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D02",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D03",
+   "location": "Reception",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D04",
+   "location": "Meeting Room",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D04",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "9260",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D06",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D07",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [
+  [
+   3,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 4,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "D04 also appears on row 4"
+  },
+  {
+   "row": 4,
+   "field": "width",
+   "rule": "size",
+   "message": "9260 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

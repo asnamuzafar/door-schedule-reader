@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G02",
+   "location": "Riser",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G03",
+   "location": "Office",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G04",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "3000",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G05",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G06",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G07",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G08",
+   "location": "Reception",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G09",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G10",
+   "location": "Reception",
+   "rating": "FD30S",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 1,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Riser"
+  },
+  {
+   "row": 3,
+   "field": "width",
+   "rule": "size",
+   "message": "3000 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

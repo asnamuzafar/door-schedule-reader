@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D02",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D03",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D04",
+   "location": "Riser",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D05",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D06",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D07",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "826",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H2"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 3,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Riser"
+  }
+ ]
+}

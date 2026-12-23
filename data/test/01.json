@@ -1,0 +1,102 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D02",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D03",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D03",
+   "location": "Kitchen",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D05",
+   "location": "Plant Room",
+   "rating": "FD30",
+   "width": "8260",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D06",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D07",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D08",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H3"
+  }
+ ],
+ "handwritten": [
+  [
+   3,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 3,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "D03 also appears on row 3"
+  },
+  {
+   "row": 4,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Plant Room"
+  },
+  {
+   "row": 4,
+   "field": "width",
+   "rule": "size",
+   "message": "8260 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

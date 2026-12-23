@@ -1,0 +1,129 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L02",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "8260",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L03",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L04",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "826",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L05",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L06",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L07",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L08",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "826",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L09",
+   "location": "Electrical",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L10",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L11",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [
+  [
+   8,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 1,
+   "field": "width",
+   "rule": "size",
+   "message": "8260 mm is outside the usual 400 to 1400 mm"
+  },
+  {
+   "row": 8,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Electrical"
+  },
+  {
+   "row": 10,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  }
+ ]
+}

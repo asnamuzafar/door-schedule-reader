@@ -1,0 +1,81 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D02",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "3000",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D03",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D04",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D05",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D06",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D07",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [
+  [
+   1,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 1,
+   "field": "width",
+   "rule": "size",
+   "message": "3000 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Store",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D02",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D03",
+   "location": "Store",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D04",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D05",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D06",
+   "location": "Stair 2",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D07",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "D08",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H2"
+  }
+ ],
+ "handwritten": [
+  [
+   5,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 5,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD60S includes smoke control; FD60 does not state it"
+  }
+ ]
+}

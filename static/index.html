@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Door Schedule Reader</title>
+<style>
+:root{--ink:#1d2a26;--mut:#5c6b65;--line:#d5ddd8;--bg:#f5f7f4;--ok:#2f6f55;--warn:#a35a00;--warnbg:#fff1d9;--bad:#a5282b;--badbg:#fde8e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:28px 18px 60px}
+h1{font-size:28px;margin:0 0 4px}p{margin:0 0 14px;max-width:68ch}.mut{color:var(--mut)}button,.pick{font:inherit;border:1px solid var(--ink);background:#fff;border-radius:6px;padding:9px 14px;cursor:pointer;display:inline-block}
+.pick.main{background:var(--ink);color:#fff}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,.pick:focus-within{outline:3px solid #7fb8a0;outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}input[type=file]{position:absolute;opacity:0;width:1px;height:1px}#msg{min-height:26px;font-weight:600}
+#pic{position:relative;border:1px solid var(--line);background:#fff}#pic img{display:block;width:100%}#mark{position:absolute;border:3px solid var(--warn);background:#ffb84633;display:none;pointer-events:none}
+.scroll{overflow-x:auto;border:1px solid var(--line);background:#fff;margin-top:14px}table{border-collapse:collapse;width:100%;min-width:900px}th,td{border-bottom:1px solid var(--line);text-align:left;padding:5px 6px}th{font-size:14px;color:var(--mut)}
+td input{width:100%;min-width:70px;font:inherit;border:1px solid transparent;background:none;padding:5px 6px;border-radius:4px}td.review input{background:var(--warnbg);border-color:var(--warn)}td.problem input{background:var(--badbg);border-color:var(--bad)}
+td button{padding:2px 8px;font-size:13px;margin-top:3px}ul{padding-left:20px;margin:6px 0}h2{font-size:19px;margin:24px 0 6px}#out{display:none}
+</style></head><body><main>
+<h1>Door Schedule Reader</h1><p>Turn a photo or poor scan of a door schedule into a clean table. Anything it isn't sure about is left for you to check.</p>
+<p class="mut">Demonstration only. The samples, product codes and rules are invented, and nothing here is fire safety advice.</p>
+<div class="row"><label class="pick main">Choose a photo<input type="file" id="file" accept="image/*"></label><button data-s="clean.jpg">Try a tilted photo</button><button data-s="poor.jpg">Try a poor scan</button><button data-s="pen.jpg">Try one changed by hand</button></div>
+<div id="msg" role="status" aria-live="polite"></div>
+<section id="out"><div id="pic"><img id="img" alt="The schedule, straightened"><div id="mark"></div></div>
+<div class="scroll"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<h2>Needs a decision</h2><ul id="probs"></ul><div class="row"><button id="csv" disabled>Download the checked table</button></div></section></main>
+<script>
+const $=i=>document.getElementById(i),N={ref:'Door',location:'Location',rating:'Fire rating',width:'Width',height:'Height',glazing:'Glazing',hardware:'Hardware'};let D,left;
+async function go(blob){$('out').style.display='none';$('msg').textContent='Reading every cell. This takes a few seconds.';const f=new FormData();f.append('file',blob,'s.jpg');
+ try{const r=await fetch('/read',{method:'POST',body:f}),j=await r.json();if(!r.ok)throw Error(j.detail);D=j;draw()}catch(e){$('msg').textContent=e.message||'Something went wrong. Please try again.'}}
+function draw(){$('img').src=D.image;$('mark').style.display='none';const h=$('head').insertRow?$('head'):0;h.innerHTML='';const tr=h.insertRow();for(const f of D.fields){const c=document.createElement('th');c.textContent=N[f];tr.append(c)}
+ $('body').innerHTML='';D.rows.forEach((r,i)=>{const t=$('body').insertRow();for(const f of D.fields){const c=r[f]||(r[f]={value:null,state:'review',why:'column not found'}),d=t.insertCell(),n=document.createElement('input');d.dataset.k=i+f;n.value=c.value||'';n.setAttribute('aria-label',`Row ${i+1} ${N[f]}`);
+  n.onfocus=()=>{if(!c.box)return;const[a,b,x,y]=c.box,m=$('mark').style;m.display='block';m.left=100*a/D.width+'%';m.top=100*b/D.height+'%';m.width=100*(x-a)/D.width+'%';m.height=100*(y-b)/D.height+'%'};
+  n.onchange=()=>{c.value=n.value;c.state='ok';sync()};d.append(n);
+  if(c.state=='review'){d.className='review';d.title=c.why;const b=document.createElement('button');b.textContent='Confirm';b.onclick=()=>{if(!n.value.trim()){n.focus();return}c.state='ok';sync()};b.onmouseenter=n.onfocus;d.append(b)}}});$('out').style.display='block';sync()}
+async function sync(){const r=await(await fetch('/check',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({rows:D.rows.map(r=>Object.fromEntries(D.fields.map(f=>[f,r[f].value])))})})).json();left=0;
+ D.rows.forEach((row,i)=>{for(const f of D.fields){const c=row[f],d=document.querySelector(`[data-k="${i+f}"]`);if(c.state=='ok'&&!r.rows[i][f]){c.state='review';c.why='not a value I recognise'}if(c.state=='review')left++;else{d.querySelector('button')?.remove()}d.className=c.state=='review'?'review':'';d.title=c.why||''}});
+ const u=$('probs');u.innerHTML='';const say=t=>{const l=document.createElement('li');l.textContent=t;u.append(l)};
+ D.rows.forEach((row,i)=>{for(const f of D.fields)if(row[f].state=='review')say(`Row ${i+1}, ${N[f].toLowerCase()}: ${row[f].why}.`)});r.problems.forEach(p=>{const d=document.querySelector(`[data-k="${p.row+p.field}"]`);if(d.className!='review')d.className='problem';say(`Row ${p.row+1}: ${p.message}.`)});
+ if(!u.children.length)say('Nothing. Every value is confirmed and no rule was broken.');const total=D.rows.length*D.fields.length;$('msg').textContent=`${total-left} of ${total} values accepted. ${left?left+' need you to check them.':'All checked.'}`;$('csv').disabled=left>0}
+$('csv').onclick=()=>{const q=v=>'"'+String(v||'').replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"',a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[D.fields.map(f=>N[f]),...D.rows.map(r=>D.fields.map(f=>r[f].value))].map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}));a.download='checked-schedule.csv';a.click()};
+$('file').onchange=e=>e.target.files[0]&&go(e.target.files[0]);document.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>go(await(await fetch('/samples/'+b.dataset.s)).blob()));
+</script></body></html>

@@ -1,0 +1,124 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G02",
+   "location": "Office",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G03",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G04",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "8260",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G05",
+   "location": "Riser",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G06",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G07",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G08",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G09",
+   "location": "Office",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G09",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G11",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 3,
+   "field": "width",
+   "rule": "size",
+   "message": "8260 mm is outside the usual 400 to 1400 mm"
+  },
+  {
+   "row": 4,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Riser"
+  },
+  {
+   "row": 9,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G09 also appears on row 9"
+  }
+ ]
+}
