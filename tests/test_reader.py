@@ -3,6 +3,7 @@ import cv2, numpy as np, pytest
 from fastapi.testclient import TestClient
 from app import app
 from reader.fields import clean, match_header
+from reader import pipeline
 from reader.pipeline import CannotRead, read
 from reader.rules import check
 
@@ -35,6 +36,15 @@ def test_blank_page_is_refused():
 def test_handwritten_change_goes_to_a_person():
     cell = read(cv2.imread(str(SAMPLES / "pen.jpg")))["rows"][3]["rating"]
     assert cell["state"] == "review" and cell["why"] == "changed by hand"
+
+
+def test_size_that_fails_the_extra_look_goes_to_a_person(monkeypatch):
+    real = pipeline.read_cell
+    # both digits-only readings say 9260, the look without that hint says 926
+    fake = lambda gray, field=None, size=70: ("926" if size == pipeline.THIRD else "9260") if field == "width" or (field is None and size == pipeline.THIRD) else real(gray, field, size)
+    monkeypatch.setattr(pipeline, "read_cell", fake)
+    cell = read(cv2.imread(str(SAMPLES / "pen.jpg")))["rows"][0]["width"]
+    assert cell["state"] == "review" and cell["why"] == "size not confirmed on another look"
 
 
 def test_web():

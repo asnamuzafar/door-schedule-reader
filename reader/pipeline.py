@@ -2,7 +2,8 @@
 
 1. Straighten the page and find the table grid (computer vision).
 2. Read every cell twice, and a third time if only one reading made sense.
-3. Accept a value only if two readings agree and the value is allowed.
+   Sizes are also read a third time when the first two agree.
+3. Accept a value only if two readings agree, the value is allowed and no third reading disagrees.
    Everything else goes to a person.
 """
 import os
@@ -138,6 +139,10 @@ def read(img):
         second.update(zip(close, ex.map(lambda k: read_cell(crop(k), cols[k[1]], SECOND), close)))
         # if exactly one of the two made sense, look once more, without restricting the characters
         unsure = [k for k in todo if (clean(cols[k[1]], first[k]) is None) != (clean(cols[k[1]], second.get(k, "")) is None)]
+        # both readings of a size are told to expect digits, so they can invent the same wrong one:
+        # sizes that agree also get a look without that hint
+        same = lambda k: clean(cols[k[1]], first[k]) is not None and clean(cols[k[1]], first[k]) == clean(cols[k[1]], second.get(k, ""))
+        unsure += [k for k in todo if cols[k[1]] in ("width", "height") and same(k)]
         third = dict(zip(unsure, ex.map(lambda k: read_cell(crop(k), None, THIRD), unsure)))
     rows = []
     for r in range(1, nr):
@@ -145,6 +150,7 @@ def read(img):
         for c, f in cols.items():
             x0, y0, x1, y1 = boxes[(r, c)]; a, b = first[(r, c)], second.get((r, c), ""); va, vb = clean(f, a), clean(f, b)
             if has_pen(table[y0:y1, x0:x1]): state, why = "review", "changed by hand"
+            elif va and va == vb and (r, c) in third and clean(f, third[(r, c)]) != va: state, why = "review", "size not confirmed on another look"
             elif va and va == vb: state, why = "ok", ""
             elif va and vb: state, why = "review", f"two readings differ: {va} or {vb}"
             elif (va or vb) and clean(f, third.get((r, c), "")) == (va or vb): state, why = "ok", "agreed on a third look"
