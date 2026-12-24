@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "WC",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Reception",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G03",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Reception",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G05",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G06",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  }
+ ],
+ "handwritten": [
+  [
+   3,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 3,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G02 also appears on row 2"
+  }
+ ]
+}

@@ -106,10 +106,11 @@ def damage(img, rng):
 
 
 def main(out, n_dev=12, n_test=30):
-    for kind, n, base in (("dev", n_dev, 1000), ("test", n_test, 9000)):
+    # "test" was used up by the first version. Later versions each need a set nobody has seen.
+    for kind, n, base in (("dev", n_dev, 1000), ("test", n_test, 9000), ("test2", n_test, 20000)):
         folder = Path(out) / kind; folder.mkdir(parents=True, exist_ok=True)
         for k in range(n):
-            rng = random.Random(base + k); rows = make_rows(rng); img, truth, pen = draw(rows, rng, kind)
+            rng = random.Random(base + k); rows = make_rows(rng); img, truth, pen = draw(rows, rng, kind.rstrip("2"))
             cv2.imwrite(str(folder / f"{k:02d}.jpg"), damage(img, rng), [cv2.IMWRITE_JPEG_QUALITY, 92])
             (folder / f"{k:02d}.json").write_text(json.dumps({"rows": truth, "handwritten": pen, "problems": check(truth)}, indent=1))
 

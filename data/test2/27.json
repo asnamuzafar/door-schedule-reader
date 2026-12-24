@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L01",
+   "location": "WC",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L03",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L04",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L05",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L06",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L07",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 1,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "L01 also appears on row 1"
+  }
+ ]
+}

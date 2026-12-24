@@ -1,0 +1,185 @@
+{
+ "set": "test2",
+ "pages": 30,
+ "pages_no_table_found": 0,
+ "cells": 1638,
+ "reader": {
+  "accepted_pct": 86.0,
+  "sent_to_person_pct": 14.0,
+  "wrong_values_accepted": 0,
+  "accuracy_of_accepted_pct": 100.0
+ },
+ "one_reading_per_cell": {
+  "right_pct": 86.8,
+  "wrong_values": 2,
+  "blank": 214
+ },
+ "plain_ocr": {
+  "right_pct": 1.5,
+  "wrong_values": 36,
+  "blank_pct": 96.3
+ },
+ "handwritten_changes": "9 of 9 sent to a person",
+ "planted_problems": "38 of 44 found straight away, 6 more on cells waiting for a person, 0 missed, 1 false alarms",
+ "seconds_per_page": 5.8,
+ "notes": [
+  "07.jpg: problem not flagged yet, row 3 below_spec (its cell is waiting for a person)",
+  "09.jpg: problem not flagged yet, row 7 duplicate (its cell is waiting for a person)",
+  "21.jpg: problem not flagged yet, row 6 below_spec (its cell is waiting for a person)",
+  "21.jpg: problem not flagged yet, row 3 duplicate (its cell is waiting for a person)",
+  "24.jpg: problem not flagged yet, row 4 below_spec (its cell is waiting for a person)",
+  "27.jpg: problem not flagged yet, row 2 duplicate (its cell is waiting for a person)"
+ ],
+ "per_page": [
+  [
+   "00",
+   1.0,
+   0
+  ],
+  [
+   "01",
+   0.75,
+   0
+  ],
+  [
+   "02",
+   1.0,
+   0
+  ],
+  [
+   "03",
+   0.07142857142857142,
+   0
+  ],
+  [
+   "04",
+   1.0,
+   0
+  ],
+  [
+   "05",
+   0.9761904761904762,
+   0
+  ],
+  [
+   "06",
+   0.8441558441558441,
+   0
+  ],
+  [
+   "07",
+   0.5714285714285714,
+   0
+  ],
+  [
+   "08",
+   1.0,
+   0
+  ],
+  [
+   "09",
+   0.6938775510204082,
+   0
+  ],
+  [
+   "10",
+   0.8392857142857143,
+   0
+  ],
+  [
+   "11",
+   0.9523809523809523,
+   0
+  ],
+  [
+   "12",
+   0.8928571428571429,
+   0
+  ],
+  [
+   "13",
+   0.8163265306122449,
+   0
+  ],
+  [
+   "14",
+   0.9047619047619048,
+   0
+  ],
+  [
+   "15",
+   0.9761904761904762,
+   0
+  ],
+  [
+   "16",
+   0.9285714285714286,
+   0
+  ],
+  [
+   "17",
+   0.9285714285714286,
+   0
+  ],
+  [
+   "18",
+   0.922077922077922,
+   0
+  ],
+  [
+   "19",
+   0.9523809523809523,
+   0
+  ],
+  [
+   "20",
+   0.9682539682539683,
+   0
+  ],
+  [
+   "21",
+   0.6071428571428571,
+   0
+  ],
+  [
+   "22",
+   0.9206349206349206,
+   0
+  ],
+  [
+   "23",
+   0.8142857142857143,
+   0
+  ],
+  [
+   "24",
+   0.8809523809523809,
+   0
+  ],
+  [
+   "25",
+   0.9285714285714286,
+   0
+  ],
+  [
+   "26",
+   0.7619047619047619,
+   0
+  ],
+  [
+   "27",
+   0.7142857142857143,
+   0
+  ],
+  [
+   "28",
+   0.9107142857142857,
+   0
+  ],
+  [
+   "29",
+   0.9571428571428572,
+   0
+  ]
+ ]
+}

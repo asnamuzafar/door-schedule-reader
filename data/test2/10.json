@@ -1,0 +1,85 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "9260",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "L02",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L03",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L04",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L05",
+   "location": "Reception",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L06",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L07",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L08",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H1"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 0,
+   "field": "width",
+   "rule": "size",
+   "message": "9260 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

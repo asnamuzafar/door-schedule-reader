@@ -1,0 +1,118 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G02",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G03",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G04",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G05",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G06",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G07",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G08",
+   "location": "Office",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G09",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G01",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G11",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 0,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  },
+  {
+   "row": 9,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G01 also appears on row 1"
+  }
+ ]
+}

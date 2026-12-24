@@ -1,0 +1,102 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D02",
+   "location": "Reception",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D01",
+   "location": "Reception",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D04",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D05",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D06",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D07",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "826",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D08",
+   "location": "Corridor",
+   "rating": "NFR",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [
+  [
+   5,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 0,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  },
+  {
+   "row": 2,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "D01 also appears on row 1"
+  },
+  {
+   "row": 5,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  }
+ ]
+}

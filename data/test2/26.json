@@ -1,0 +1,60 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L02",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L03",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L04",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L05",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "826",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L06",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [],
+ "problems": []
+}
