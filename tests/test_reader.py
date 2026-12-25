@@ -15,6 +15,7 @@ web = TestClient(app)
     ("ref", "D04", "D04"), ("ref", "DO4", "D04"), ("ref", "DS4", None),
     ("rating", "FD3O", "FD30"), ("rating", "FD60S", "FD60S"), ("rating", "FD45", None),
     ("width", "926 mm", "926"), ("height", "040", None),
+    ("hardware", "H4", "H4"), ("hardware", "HS =", None),
     ("location", "Meeting Roon", "Meeting Room"), ("location", "???", None)])
 def test_clean(field, raw, want): assert clean(field, raw) == want
 

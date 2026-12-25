@@ -67,8 +67,8 @@ def clean(field, raw):
         return closest(text, GLAZING, 0.9) or (
             "VP" + compact[2:].translate(_TO_DIGIT) if re.fullmatch(r"VP[1-3I|LZ]", compact) else None)
     if field == "hardware":
-        m = re.fullmatch(r"H([1-5I|LSZ])", compact)
-        return "H" + m[1].translate(_TO_DIGIT) if m else None
+        # As with references, letters are never turned into digits: "HS" could be H4 or H5.
+        return compact if compact in HARDWARE else None
     raise ValueError(field)
 
 
