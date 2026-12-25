@@ -1,0 +1,108 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G02",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G03",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "9260",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G04",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G05",
+   "location": "Electrical",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G06",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G07",
+   "location": "WC",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G08",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G09",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G10",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H3"
+  }
+ ],
+ "handwritten": [
+  [
+   4,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 2,
+   "field": "width",
+   "rule": "size",
+   "message": "9260 mm is outside the usual 400 to 1400 mm"
+  }
+ ]
+}

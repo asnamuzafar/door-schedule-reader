@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Stair 1",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D02",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D03",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D04",
+   "location": "Corridor",
+   "rating": "NFR",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D05",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "1126",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D06",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 0,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 1"
+  }
+ ]
+}

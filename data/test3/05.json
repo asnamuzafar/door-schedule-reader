@@ -1,0 +1,87 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L02",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L03",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L04",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L05",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L06",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L07",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L08",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "L09",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H1"
+  }
+ ],
+ "handwritten": [],
+ "problems": []
+}

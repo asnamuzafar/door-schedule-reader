@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G03",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G04",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G05",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G06",
+   "location": "Meeting Room",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G07",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 3,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  }
+ ]
+}

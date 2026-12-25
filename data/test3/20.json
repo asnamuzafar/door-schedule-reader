@@ -1,0 +1,73 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G02",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G03",
+   "location": "Electrical",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G04",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "826",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G05",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G01",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H1"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 2,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Electrical"
+  },
+  {
+   "row": 5,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G01 also appears on row 1"
+  }
+ ]
+}

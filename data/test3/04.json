@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "826",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Store",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G03",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G04",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G05",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP2",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G02",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G07",
+   "location": "Corridor",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G08",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G09",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2100",
+   "glazing": "None",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [
+  [
+   6,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 5,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G02 also appears on row 2"
+  }
+ ]
+}

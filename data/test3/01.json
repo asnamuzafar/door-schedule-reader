@@ -1,0 +1,103 @@
+{
+ "rows": [
+  {
+   "ref": "L01",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "L02",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "926",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L03",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "926",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "L04",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L05",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L06",
+   "location": "Plant Room",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "L07",
+   "location": "Stair 2",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L08",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H3"
+  },
+  {
+   "ref": "L09",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP3",
+   "hardware": "H4"
+  },
+  {
+   "ref": "L10",
+   "location": "WC",
+   "rating": "NFR",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H4"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 6,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60S at Stair 2"
+  }
+ ]
+}
