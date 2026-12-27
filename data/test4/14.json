@@ -1,0 +1,108 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G02",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP3",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G03",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G04",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G05",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G04",
+   "location": "Corridor",
+   "rating": "NFR",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G07",
+   "location": "WC",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G08",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G09",
+   "location": "Electrical",
+   "rating": "FD60S",
+   "width": "826",
+   "height": "2040",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G10",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP3",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [
+  [
+   8,
+   "rating"
+  ]
+ ],
+ "problems": [
+  {
+   "row": 5,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G04 also appears on row 4"
+  }
+ ]
+}

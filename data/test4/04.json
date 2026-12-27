@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "Electrical",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G02",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "826",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G03",
+   "location": "Kitchen",
+   "rating": "FD30S",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G04",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "G05",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "1126",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G06",
+   "location": "Meeting Room",
+   "rating": "FD30S",
+   "width": "826",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H2"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 0,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Electrical"
+  }
+ ]
+}

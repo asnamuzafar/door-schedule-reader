@@ -1,0 +1,85 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D02",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP3",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D03",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D04",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D05",
+   "location": "Riser",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D06",
+   "location": "Stair 2",
+   "rating": "FD60S",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D07",
+   "location": "Office",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D08",
+   "location": "Riser",
+   "rating": "FD60",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 4,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Riser"
+  }
+ ]
+}

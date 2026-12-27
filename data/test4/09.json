@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "ref": "G01",
+   "location": "WC",
+   "rating": "NFR",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G02",
+   "location": "Store",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H1"
+  },
+  {
+   "ref": "G03",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "926",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G04",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G05",
+   "location": "Office",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G06",
+   "location": "Reception",
+   "rating": "FD30",
+   "width": "726",
+   "height": "2110",
+   "glazing": "None",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G07",
+   "location": "Electrical",
+   "rating": "FD30",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H5"
+  },
+  {
+   "ref": "G08",
+   "location": "Meeting Room",
+   "rating": "FD30",
+   "width": "1026",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H2"
+  },
+  {
+   "ref": "G04",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2400",
+   "glazing": "VP2",
+   "hardware": "H4"
+  },
+  {
+   "ref": "G10",
+   "location": "Electrical",
+   "rating": "FD60",
+   "width": "926",
+   "height": "2040",
+   "glazing": "Half",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 6,
+   "field": "rating",
+   "rule": "below_spec",
+   "message": "FD30 given, but the specification asks for FD60 at Electrical"
+  },
+  {
+   "row": 8,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "G04 also appears on row 4"
+  }
+ ]
+}

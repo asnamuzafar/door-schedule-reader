@@ -1,0 +1,85 @@
+{
+ "rows": [
+  {
+   "ref": "D01",
+   "location": "Kitchen",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2100",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D02",
+   "location": "Reception",
+   "rating": "NFR",
+   "width": "1126",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D03",
+   "location": "Stair 1",
+   "rating": "FD60S",
+   "width": "726",
+   "height": "2040",
+   "glazing": "VP1",
+   "hardware": "H4"
+  },
+  {
+   "ref": "D01",
+   "location": "Kitchen",
+   "rating": "FD30",
+   "width": "926",
+   "height": "2400",
+   "glazing": "None",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D05",
+   "location": "Corridor",
+   "rating": "FD30",
+   "width": "826",
+   "height": "2400",
+   "glazing": "Half",
+   "hardware": "H1"
+  },
+  {
+   "ref": "D06",
+   "location": "Store",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2100",
+   "glazing": "VP1",
+   "hardware": "H3"
+  },
+  {
+   "ref": "D07",
+   "location": "Corridor",
+   "rating": "FD30S",
+   "width": "1026",
+   "height": "2110",
+   "glazing": "VP2",
+   "hardware": "H5"
+  },
+  {
+   "ref": "D08",
+   "location": "Office",
+   "rating": "NFR",
+   "width": "726",
+   "height": "2110",
+   "glazing": "Half",
+   "hardware": "H5"
+  }
+ ],
+ "handwritten": [],
+ "problems": [
+  {
+   "row": 3,
+   "field": "ref",
+   "rule": "duplicate",
+   "message": "D01 also appears on row 1"
+  }
+ ]
+}

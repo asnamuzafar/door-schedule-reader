@@ -1,0 +1,98 @@
+[
+ {
+  "schedule": "Clinic",
+  "source": "https://docs.planning.org.uk/20230206/127/ROZNDAPJKEW00/4nqawcamdblkjx48.pdf",
+  "values": 40,
+  "accepted_and_correct": 40,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Shop and office",
+  "source": "https://docs.planning.org.uk/20240624/182/SFDBK3EWIUV00/mhuw5f3tqs0ite04.pdf",
+  "values": 20,
+  "accepted_and_correct": 15,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Sports changing rooms",
+  "source": "https://docs.planning.org.uk/20220127/15/R20649OKGDZ00/ajglfjbkg1irg6up.pdf",
+  "values": 36,
+  "accepted_and_correct": 36,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "House",
+  "source": "https://docs.planning.org.uk/20251231/48/_LEWIS_DCAPR_130409/tyqzx02wklh04o5j.pdf",
+  "values": 42,
+  "accepted_and_correct": 41,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "College, risers",
+  "source": "https://docs.planning.org.uk/20241211/163/SN5OS4ECIAY00/5rhtnngied3hc7ls.pdf",
+  "values": 20,
+  "accepted_and_correct": 20,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Fire station",
+  "source": "https://docs.planning.org.uk/20231204/171/S42EXLCSJ1X00/81mn4klh4mhy5wna.pdf",
+  "values": 28,
+  "accepted_and_correct": 22,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Housing, type A",
+  "source": "https://docs.planning.org.uk/20241217/28/SOE17ZTYGW500/egi50yim9hza37s9.pdf",
+  "values": 48,
+  "accepted_and_correct": 46,
+  "note": "used while building",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Maisonettes",
+  "source": "https://docs.planning.org.uk/20260821/12/TJYH04NIH2N00/ux4xhqmmot73oq8n.pdf",
+  "values": 55,
+  "accepted_and_correct": 46,
+  "note": "first run: not found",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Hotel",
+  "source": "https://docs.planning.org.uk/20230919/94/S0YZUCNHII100/98nndhwhr3gf27nr.pdf",
+  "values": 8,
+  "accepted_and_correct": 4,
+  "note": "first run: one of two rows found, nothing accepted",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Housing, type B",
+  "source": "https://docs.planning.org.uk/20250612/39/SXP5RWSHMJU00/4gqmxkrneifv9jw9.pdf",
+  "values": 44,
+  "accepted_and_correct": 32,
+  "note": "first run: not found",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "College, ground floor",
+  "source": "https://docs.planning.org.uk/20241211/163/SN5OS4ECIAY00/5rhtnngied3hc7ls.pdf",
+  "values": 76,
+  "accepted_and_correct": 55,
+  "note": "first run: 55 accepted, all correct",
+  "accepted_and_wrong": 0
+ },
+ {
+  "schedule": "Mayfair office",
+  "source": "https://docs.planning.org.uk/20211210/115/R3R2A1RPHNH00/m130beudtbo9oxz5.pdf",
+  "values": 20,
+  "accepted_and_correct": 15,
+  "note": "first run: not found",
+  "accepted_and_wrong": 0
+ }
+]
