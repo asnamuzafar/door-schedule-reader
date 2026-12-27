@@ -6,8 +6,20 @@ import json, random, sys
 from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-from .fields import FIELDS, HEADERS, LOCATIONS, GLAZING, HARDWARE
+from .fields import FIELDS, GLAZING, HARDWARE
 from .rules import SPEC, check
+
+HEADERS = {
+    "ref": ["Door Ref", "Door No", "Mark", "Ref", "Door Mark"],
+    "location": ["Location", "Room", "Area", "Position"],
+    "rating": ["Fire Rating", "Rating", "Fire Class", "FR"],
+    "width": ["Width", "W (mm)", "Leaf W", "Width mm"],
+    "height": ["Height", "H (mm)", "Leaf H", "Height mm"],
+    "glazing": ["Glazing", "Vision Panel", "VP"],
+    "hardware": ["Hardware", "Ironmongery", "Iron. Set", "HW Set"],
+}
+LOCATIONS = ["Stair 1", "Stair 2", "Corridor", "Plant Room", "Office", "Store",
+             "Riser", "Kitchen", "Meeting Room", "Reception", "WC", "Electrical"]
 
 F = "/usr/share/fonts/truetype/"
 FONTS = {"dev": [F + "dejavu/DejaVuSans.ttf", F + "liberation/LiberationSans-Regular.ttf"],
@@ -27,7 +39,7 @@ def make_rows(rng):
     rows, letter = [], rng.choice("DGL")
     for i in range(rng.randint(6, 11)):
         loc = rng.choice(LOCATIONS)
-        need = SPEC.get(loc)
+        need = SPEC.get(loc.lower())
         rating = need if need else rng.choice(["NFR", "FD30", "FD30S", "FD30"])
         rows.append({"ref": f"{letter}{i + 1:02d}", "location": loc, "rating": rating,
                      "width": str(rng.choice([726, 826, 926, 1026, 1126])),
@@ -37,7 +49,7 @@ def make_rows(rng):
     if rng.random() < .5:
         a, b = rng.sample(range(len(rows)), 2); rows[max(a, b)]["ref"] = rows[min(a, b)]["ref"]
     if rng.random() < .6:
-        r = rng.choice(rows); r["location"] = rng.choice(list(SPEC)); r["rating"] = "FD30"
+        r = rng.choice(rows); r["location"] = rng.choice([n for n in LOCATIONS if n.lower() in SPEC]); r["rating"] = "FD30"
     if rng.random() < .4:
         rng.choice(rows)["width"] = rng.choice(["9260", "3000", "8260"])
     return rows
@@ -107,10 +119,10 @@ def damage(img, rng):
 
 def main(out, n_dev=12, n_test=30):
     # "test" was used up by the first version. Later versions each need a set nobody has seen.
-    for kind, n, base in (("dev", n_dev, 1000), ("test", n_test, 9000), ("test2", n_test, 20000), ("test3", n_test, 30000)):
+    for kind, n, base in (("dev", n_dev, 1000), ("test", n_test, 9000), ("test2", n_test, 20000), ("test3", n_test, 30000), ("test4", n_test, 40000)):
         folder = Path(out) / kind; folder.mkdir(parents=True, exist_ok=True)
         for k in range(n):
-            rng = random.Random(base + k); rows = make_rows(rng); img, truth, pen = draw(rows, rng, kind.rstrip("23"))
+            rng = random.Random(base + k); rows = make_rows(rng); img, truth, pen = draw(rows, rng, kind.rstrip("234"))
             cv2.imwrite(str(folder / f"{k:02d}.jpg"), damage(img, rng), [cv2.IMWRITE_JPEG_QUALITY, 92])
             (folder / f"{k:02d}.json").write_text(json.dumps({"rows": truth, "handwritten": pen, "problems": check(truth)}, indent=1))
 
